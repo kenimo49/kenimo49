@@ -112,11 +112,11 @@ More on [zenn.dev/kenimo49](https://zenn.dev/kenimo49)
 
 [Claude Code cron運用の3罠、深夜に静かに死にます](https://qiita.com/kenimo49/items/daafee6cc00ba1544159) — 2026-12-07
 
+[MCPサーバーの約40%は認証なし、繋いだ瞬間からあなたも標的です](https://qiita.com/kenimo49/items/4bf58ad578ff9ada3bb3) — 2026-12-07
+
 [1Password公式の例文が、自作のgitleaksルールに2回検出された](https://qiita.com/kenimo49/items/9542c673d0acbd492c43) — 2026-11-28
 
 [CLAUDE.mdを6モジュールで棚卸ししたら、実行駆動とトレースが空でした](https://qiita.com/kenimo49/items/c7ca4ec32b4d5a608ec2) — 2026-11-23
-
-[Claude Code の Skill 101本のうち、動いたのは10本でした](https://qiita.com/kenimo49/items/8a8cc8d3b8f5739ffebc) — 2026-11-23
 <!-- qiita ends -->
 
 More on [qiita.com/kenimo49](https://qiita.com/kenimo49)
@@ -128,5 +128,5 @@ If my tools or research helped you, you can [sponsor my open-source work](https:
 ---
 
 <sub>This README rebuilds itself daily via <a href="https://github.com/kenimo49/kenimo49/blob/main/.github/workflows/update-readme.yml">GitHub Actions</a>, pulling from <a href="https://kenimoto.dev/ai/publications.md">kenimoto.dev/ai/publications.md</a> (the AI-readable feed), Zenn, and Qiita. <!-- updated starts -->
-Last refreshed: 2026-12-11 06:05 JST
+Last refreshed: 2026-12-12 06:05 JST
 <!-- updated ends --></sub>
