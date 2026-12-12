@@ -72,6 +72,8 @@ Full catalog (EN / JA / PT / ES): [kenimoto.dev → Publications](https://kenimo
 ### Blog (EN)
 
 <!-- blog starts -->
+[Claude Code Output Styles: 4 Built-In Styles](https://kenimoto.dev/blog/claude-code-output-styles-4-built-in-styles/) — 2026-12-12
+
 [Claude Opus 4.7 Effort: 5 Levels, Price per Task](https://kenimoto.dev/blog/claude-opus-4-7-effort-5-levels-price-per-task/) — 2026-12-03
 
 [Agent Harness Components: 5 Definitions, 6 Parts](https://kenimoto.dev/blog/agent-harness-6-components-5-definitions/) — 2026-11-28
@@ -79,8 +81,6 @@ Full catalog (EN / JA / PT / ES): [kenimoto.dev → Publications](https://kenimo
 [Voice AI Verification: 300ms Myth, Half True](https://kenimoto.dev/blog/voice-ai-verification-latency-tradeoff/) — 2026-11-28
 
 [GitHub Copilot CLI vs Claude Code: 7 Differences](https://kenimoto.dev/blog/github-copilot-cli-vs-claude-code-7-differences/) — 2026-11-22
-
-[Vibe Coding vs Spec-Driven Development: 3 Angles](https://kenimoto.dev/blog/vibe-coding-vs-spec-driven-development-3-angles/) — 2026-11-20
 <!-- blog ends -->
 
 More on [kenimoto.dev](https://kenimoto.dev/blog/)
@@ -128,5 +128,5 @@ If my tools or research helped you, you can [sponsor my open-source work](https:
 ---
 
 <sub>This README rebuilds itself daily via <a href="https://github.com/kenimo49/kenimo49/blob/main/.github/workflows/update-readme.yml">GitHub Actions</a>, pulling from <a href="https://kenimoto.dev/ai/publications.md">kenimoto.dev/ai/publications.md</a> (the AI-readable feed), Zenn, and Qiita. <!-- updated starts -->
-Last refreshed: 2026-12-12 06:05 JST
+Last refreshed: 2026-12-13 06:05 JST
 <!-- updated ends --></sub>
