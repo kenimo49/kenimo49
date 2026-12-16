@@ -72,6 +72,8 @@ Full catalog (EN / JA / PT / ES): [kenimoto.dev → Publications](https://kenimo
 ### Blog (EN)
 
 <!-- blog starts -->
+[Flash Attention 3 KV Cache: nanochat in 352 LOC](https://kenimoto.dev/blog/nanochat-inference-engine-flash-attention-3-kv-cache/) — 2026-12-16
+
 [5 Definitions of Context Engineering. 1 Ships.](https://kenimoto.dev/blog/context-engineering-5-definitions-1-ships/) — 2026-12-15
 
 [Claude Code Output Styles: 4 Built-In Styles](https://kenimoto.dev/blog/claude-code-output-styles-4-built-in-styles/) — 2026-12-12
@@ -79,8 +81,6 @@ Full catalog (EN / JA / PT / ES): [kenimoto.dev → Publications](https://kenimo
 [Claude Opus 4.7 Effort: 5 Levels, Price per Task](https://kenimoto.dev/blog/claude-opus-4-7-effort-5-levels-price-per-task/) — 2026-12-03
 
 [Agent Harness Components: 5 Definitions, 6 Parts](https://kenimoto.dev/blog/agent-harness-6-components-5-definitions/) — 2026-11-28
-
-[Voice AI Verification: 300ms Myth, Half True](https://kenimoto.dev/blog/voice-ai-verification-latency-tradeoff/) — 2026-11-28
 <!-- blog ends -->
 
 More on [kenimoto.dev](https://kenimoto.dev/blog/)
@@ -108,6 +108,8 @@ More on [zenn.dev/kenimo49](https://zenn.dev/kenimo49)
 ### Qiita (JA)
 
 <!-- qiita starts -->
+[あなたのメルマガ、迷惑メールを送る装置にされていませんか？ボット145件の実例](https://qiita.com/kenimo49/items/9b46a7ce53fa582f1dbb) — 2026-12-14
+
 [人がコードを読まないStrongDMのソフトウェアファクトリーを支える3つの部品](https://qiita.com/kenimo49/items/af06b8b874a2ed06abf9) — 2026-12-08
 
 [Claude Code cron運用の3罠、深夜に静かに死にます](https://qiita.com/kenimo49/items/daafee6cc00ba1544159) — 2026-12-07
@@ -115,8 +117,6 @@ More on [zenn.dev/kenimo49](https://zenn.dev/kenimo49)
 [MCPサーバーの約40%は認証なし、繋いだ瞬間からあなたも標的です](https://qiita.com/kenimo49/items/4bf58ad578ff9ada3bb3) — 2026-12-07
 
 [1Password公式の例文が、自作のgitleaksルールに2回検出された](https://qiita.com/kenimo49/items/9542c673d0acbd492c43) — 2026-11-28
-
-[CLAUDE.mdを6モジュールで棚卸ししたら、実行駆動とトレースが空でした](https://qiita.com/kenimo49/items/c7ca4ec32b4d5a608ec2) — 2026-11-23
 <!-- qiita ends -->
 
 More on [qiita.com/kenimo49](https://qiita.com/kenimo49)
@@ -128,5 +128,5 @@ If my tools or research helped you, you can [sponsor my open-source work](https:
 ---
 
 <sub>This README rebuilds itself daily via <a href="https://github.com/kenimo49/kenimo49/blob/main/.github/workflows/update-readme.yml">GitHub Actions</a>, pulling from <a href="https://kenimoto.dev/ai/publications.md">kenimoto.dev/ai/publications.md</a> (the AI-readable feed), Zenn, and Qiita. <!-- updated starts -->
-Last refreshed: 2026-12-16 06:05 JST
+Last refreshed: 2026-12-17 06:04 JST
 <!-- updated ends --></sub>
