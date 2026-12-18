@@ -72,6 +72,8 @@ Full catalog (EN / JA / PT / ES): [kenimoto.dev → Publications](https://kenimo
 ### Blog (EN)
 
 <!-- blog starts -->
+[Claude Code /fast Mode on Opus 4.7: 2x Billing](https://kenimoto.dev/blog/claude-fast-mode-opus-4-7-2x-billing/) — 2026-12-18
+
 [Sakana AI: The One Loop Behind 3 Techniques](https://kenimoto.dev/blog/sakana-ai-how-it-works/) — 2026-12-17
 
 [Flash Attention 3 KV Cache: nanochat in 352 LOC](https://kenimoto.dev/blog/nanochat-inference-engine-flash-attention-3-kv-cache/) — 2026-12-16
@@ -79,8 +81,6 @@ Full catalog (EN / JA / PT / ES): [kenimoto.dev → Publications](https://kenimo
 [5 Definitions of Context Engineering. 1 Ships.](https://kenimoto.dev/blog/context-engineering-5-definitions-1-ships/) — 2026-12-15
 
 [Claude Code Output Styles: 4 Built-In Styles](https://kenimoto.dev/blog/claude-code-output-styles-4-built-in-styles/) — 2026-12-12
-
-[Claude Opus 4.7 Effort: 5 Levels, Price per Task](https://kenimoto.dev/blog/claude-opus-4-7-effort-5-levels-price-per-task/) — 2026-12-03
 <!-- blog ends -->
 
 More on [kenimoto.dev](https://kenimoto.dev/blog/)
@@ -128,5 +128,5 @@ If my tools or research helped you, you can [sponsor my open-source work](https:
 ---
 
 <sub>This README rebuilds itself daily via <a href="https://github.com/kenimo49/kenimo49/blob/main/.github/workflows/update-readme.yml">GitHub Actions</a>, pulling from <a href="https://kenimoto.dev/ai/publications.md">kenimoto.dev/ai/publications.md</a> (the AI-readable feed), Zenn, and Qiita. <!-- updated starts -->
-Last refreshed: 2026-12-18 06:04 JST
+Last refreshed: 2026-12-19 06:03 JST
 <!-- updated ends --></sub>
