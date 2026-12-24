@@ -1,52 +1,52 @@
-<a href="https://kenimoto.dev"><img src="assets/header.png" alt="Ken Imoto — AI Agent Engineer. LLMO, Context Engineering, Harness Engineering." width="100%" /></a>
+<a href="https://kenimoto.dev"><img src="assets/header.png" alt="Ken Imoto — Software engineer. Testing whether AI is actually usable, with measurements and research." width="100%" /></a>
 
 <p align="center">
   <a href="https://kenimoto.dev"><img src="https://img.shields.io/badge/kenimoto.dev-1E3A5F?style=flat-square&logo=astro&logoColor=white" alt="Website" /></a>
-  <a href="https://llmoframework.com"><img src="https://img.shields.io/badge/LLMO_Framework-1E3A5F?style=flat-square&logoColor=white" alt="LLMO Framework" /></a>
   <a href="https://x.com/kenimo49"><img src="https://img.shields.io/badge/X-1E3A5F?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://linkedin.com/in/kenimo49"><img src="https://img.shields.io/badge/LinkedIn-1E3A5F?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://zenn.dev/kenimo49"><img src="https://img.shields.io/badge/Zenn-1E3A5F?style=flat-square&logo=zenn&logoColor=white" alt="Zenn" /></a>
   <a href="https://qiita.com/kenimo49"><img src="https://img.shields.io/badge/Qiita-1E3A5F?style=flat-square&logo=qiita&logoColor=white" alt="Qiita" /></a>
   <a href="https://dev.to/kenimo49"><img src="https://img.shields.io/badge/dev.to-1E3A5F?style=flat-square&logo=devdotto&logoColor=white" alt="Dev.to" /></a>
+  <a href="https://huggingface.co/kenimo49"><img src="https://img.shields.io/badge/Hugging_Face-1E3A5F?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face" /></a>
 </p>
 
-Creator of the [LLMO Framework](https://llmoframework.com). I design harnesses that automate dev, ops, and marketing with Claude Code — then publish what actually happened, with numbers.
+I bring AI agents and local LLMs into development and into running a business, then publish what works and what doesn't — as tools, datasets, papers, and books. Where I can, the numbers come with the code to rerun them.
 
-<p align="center">
-  <b>400K+</b> article views (Qiita + Zenn)&nbsp;&nbsp;·&nbsp;&nbsp;<b>40+</b> books (Kindle + Zenn)&nbsp;&nbsp;·&nbsp;&nbsp;<b>4</b> research papers
-</p>
+### Measuring RAG
 
-<p align="center">
-  <b>Building AI-search-ready content? Start with the <a href="https://llmoframework.com">LLMO Framework</a>.</b>
-</p>
-
-<p align="center">
-  <sub>If this work has saved you time, you can support its continued maintenance through <a href="https://github.com/sponsors/kenimo49">GitHub Sponsors</a> or <a href="https://ko-fi.com/kenimo49">Ko-fi</a>.</sub>
-</p>
-
-### Products
+One fictional company's internal documents, used end to end: a dataset to diagnose with, a harness to measure with, an advisor that answers from those measurements, and a video course that walks through all of it.
 
 | | |
 |---|---|
-| [**LLMO Framework**](https://llmoframework.com) | The open methodology for LLM Optimization (AEO + GEO) — getting your content found and cited by AI search |
-| [**llmo-checker**](https://github.com/open-llmo/llmo-checker) | Lighthouse-style CLI that scores how AI-retrievable a URL is: llms.txt, JSON-LD, robots policy, semantic structure → 0–100 LLMO Score |
+| [**Fernlight-RAG-Bench-ja**](https://github.com/kenimo49/Fernlight-RAG-Bench-ja) | 74 internal documents (Word / Excel / PDF) in clean and messy versions, 367 questions — find where your RAG breaks. Also on [Hugging Face](https://huggingface.co/datasets/kenimo49/Fernlight-RAG-Bench-ja) |
+| [**rag-retriever-bench**](https://github.com/kenimo49/rag-retriever-bench) | Same corpus, same queries, same metrics — swap only the retrieval backend |
+| [**rag-db-advisor**](https://github.com/kenimo49/rag-db-advisor) | Which DB / retriever for your RAG? Answers backed by rag-retriever-bench numbers (MCP + CLI) |
+| [**Advanced RAG course**](https://coloso.jp/products/softwareengineer-imoto-jp?utm_source=github&utm_medium=profile&utm_campaign=kenimo49-readme) | Video course (Japanese, Coloso): RAG → knowledge graphs → GraphRAG, measured on the Fernlight documents. Code: [day1-advanced-rag-code](https://github.com/kenimo49/day1-advanced-rag-code) |
+
+### Running coding agents
+
+| | |
+|---|---|
+| [**opencut-mcp**](https://github.com/kenimo49/opencut-mcp) | Let Claude drive the OpenCut video editor through MCP |
+| [**agentseats**](https://github.com/kenimo49/agentseats) | Can this machine take one more Claude Code session? Free seats from memory, pressure, disk, and heat |
+| [**bestnext**](https://github.com/kenimo49/bestnext) | From one ledger of everything you could do, today's must-dos — and what can wait, with reasons (CLI + MCP) |
+| [**mcp-scorecard**](https://github.com/kenimo49/mcp-scorecard) | Before you install an MCP server: token footprint, tool scoping, security, and name safety |
+| [**private-lint**](https://github.com/kenimo49/private-lint) | Git hook that blocks private names from being committed or pushed; patterns never leave your machine |
 
 ### kenimoto Claude Code Kit
 
-A focused set of tools I use daily to keep Claude Code sessions productive across long work. Follow one, you'll want the others.
-
 | | |
 |---|---|
-| [**compact-ops**](https://github.com/kenimo49/compact-ops) | Preserve session state across `/compact` — no lost context, no manual re-briefing |
-| [**claude-shift**](https://github.com/kenimo49/claude-shift) | Switch between multiple Claude Code accounts safely; observe 5-hour / weekly usage across them |
-| [**hook-chain-lens**](https://github.com/kenimo49/hook-chain-lens) | Diagnose your Claude Code hooks: see the merged fire order across user / project / plugin scopes, catch dead matchers and missing script paths |
+| [**compact-ops**](https://github.com/kenimo49/compact-ops) | Keep session state across `/compact` — no lost context, no manual re-briefing |
+| [**claude-shift**](https://github.com/kenimo49/claude-shift) | Switch between Claude Code accounts safely; watch 5-hour / weekly usage across them |
+| [**hook-chain-lens**](https://github.com/kenimo49/hook-chain-lens) | See how your hooks actually merge and fire across user / project / plugin scopes |
 
-More: [open-llmo](https://github.com/open-llmo) (research initiative) · [voice-clone](https://github.com/kenimo49/voice-clone) (3-sec voice cloning on Qwen3-TTS) · [speech-habit-lens](https://github.com/kenimo49/speech-habit-lens) (speech analyzer) · [domain-pre-flight](https://github.com/kenimo49/domain-pre-flight) (domain checks) · [persona-hub](https://github.com/kenimo49/persona-hub) (persona SDK)
-
-New products ship weekly: [kenimoto.dev → Products](https://kenimoto.dev/products/)
+More: [rhythm-lens](https://github.com/kenimo49/rhythm-lens) (rhythm meter for Japanese prose) · [speech-habit-lens](https://github.com/kenimo49/speech-habit-lens) (speech analyzer) · [quake-lens](https://github.com/kenimo49/quake-lens) (aftershock statistics, CLI + MCP) · [historymap](https://github.com/kenimo49/historymap) (YAML → product timeline) · [domain-pre-flight](https://github.com/kenimo49/domain-pre-flight) (domain checks) · [404-games](https://github.com/kenimo49/404-games) · [llmo-guide](https://github.com/kenimo49/llmo-guide) — all products: [kenimoto.dev → Products](https://kenimoto.dev/products/)
 
 ### Research
 
+- Rhythmic Monotonization in LLM-Generated Text Is Cross-Lingual — [DOI:10.5281/zenodo.21424904](https://doi.org/10.5281/zenodo.21424904) · [code](https://github.com/kenimo49/llm-rhythm-crosslingual)
+- Lexical and Rhythmic Fingerprints of Japanese LLM-Generated Text — [DOI:10.5281/zenodo.21413035](https://doi.org/10.5281/zenodo.21413035) · [code](https://github.com/kenimo49/llm-text-fingerprints-ja)
 - When Free Executors Cost More: The Free-Executor Paradox in Iterative LLM Code-Repair Loops — [DOI:10.5281/zenodo.20978074](https://doi.org/10.5281/zenodo.20978074) · [code](https://github.com/kenimo49/free-executor-paradox)
 - Excess Vocabulary in Japanese AI-Generated Text — [DOI:10.5281/zenodo.19233934](https://doi.org/10.5281/zenodo.19233934) · [code](https://github.com/kenimo49/excess-vocabulary-ja)
 - AI Text Slop: Stylistic Convergence Across Six LLMs — [DOI:10.5281/zenodo.19173035](https://doi.org/10.5281/zenodo.19173035) · [code](https://github.com/kenimo49/ai-text-slop)
@@ -54,16 +54,18 @@ New products ship weekly: [kenimoto.dev → Products](https://kenimoto.dev/produ
 
 ### Books
 
+**[MCP実践セキュリティ](https://kenimoto.dev/ja/books/mcp-security-practice/)** (Impress NextPublishing, 2026) — securing MCP servers before they go to production. Companion tool: [mcp-scorecard](https://github.com/kenimo49/mcp-scorecard).
+
 <table><tr>
-<td align="center" width="16%"><a href="https://kenimoto.dev/books/harness-engineering-guide/"><img height="190" src="assets/covers/harness-engineering-guide.jpg" alt="Harness Engineering" /><br /><sub><b>Harness&nbsp;Engineering</b></sub></a></td>
-<td align="center" width="16%"><a href="https://kenimoto.dev/books/context-engineering/"><img height="190" src="assets/covers/context-engineering.jpg" alt="Context Engineering" /><br /><sub><b>Context&nbsp;Engineering</b></sub></a></td>
-<td align="center" width="16%"><a href="https://kenimoto.dev/books/claude-code-mastery/"><img height="190" src="assets/covers/claude-code-mastery.jpg" alt="Practical Claude Code" /><br /><sub><b>Claude&nbsp;Code</b></sub></a></td>
-<td align="center" width="16%"><a href="https://kenimoto.dev/books/llmo-ai-search-optimization/"><img height="190" src="assets/covers/llmo.jpg" alt="LLMO" /><br /><sub><b>LLMO</b></sub></a></td>
+<td align="center" width="16%"><a href="https://kenimoto.dev/ja/books/mcp-security-practice/"><img height="190" src="assets/covers/mcp-security-practice.jpg" alt="MCP実践セキュリティ (Impress)" /><br /><sub><b>MCP&nbsp;Security</b><br />Impress</sub></a></td>
 <td align="center" width="16%"><a href="https://kenimoto.dev/books/knowledge-graph-practical-guide/"><img height="190" src="assets/covers/knowledge-graph.jpg" alt="The Practical Knowledge Graph Guide" /><br /><sub><b>Knowledge&nbsp;Graph</b></sub></a></td>
-<td align="center" width="16%"><a href="https://kenimoto.dev/books/voice-ai-300ms-ux/"><img height="190" src="assets/covers/voice-ai-300ms-ux.jpg" alt="The 300ms Threshold" /><br /><sub><b>300ms&nbsp;Threshold</b></sub></a></td>
+<td align="center" width="16%"><a href="https://kenimoto.dev/books/harness-engineering-guide/"><img height="190" src="assets/covers/harness-engineering-guide.jpg" alt="Harness Engineering" /><br /><sub><b>Harness&nbsp;Engineering</b></sub></a></td>
+<td align="center" width="16%"><a href="https://kenimoto.dev/books/claude-code-mastery/"><img height="190" src="assets/covers/claude-code-mastery.jpg" alt="Practical Claude Code" /><br /><sub><b>Claude&nbsp;Code</b></sub></a></td>
+<td align="center" width="16%"><a href="https://kenimoto.dev/books/context-engineering/"><img height="190" src="assets/covers/context-engineering.jpg" alt="Context Engineering" /><br /><sub><b>Context&nbsp;Engineering</b></sub></a></td>
+<td align="center" width="16%"><a href="https://kenimoto.dev/books/harness-code-review/"><img height="190" src="assets/covers/harness-code-review.jpg" alt="Systematizing AI Code Review" /><br /><sub><b>AI&nbsp;Code&nbsp;Review</b></sub></a></td>
 </tr></table>
 
-Full catalog (EN / JA / PT / ES): [kenimoto.dev → Publications](https://kenimoto.dev/#publications)
+Full catalog (EN / JA / PT / ES): [kenimoto.dev → Books](https://kenimoto.dev/books/)
 
 ### Latest writing
 
@@ -110,23 +112,23 @@ More on [zenn.dev/kenimo49](https://zenn.dev/kenimo49)
 <!-- qiita starts -->
 [LLM as a judgeは10通り壊して試す、本番で嘘を言わせないために](https://qiita.com/kenimo49/items/d4f394128ee7f6967e12) — 2026-12-21
 
+[KV量子化2フラグでQwenの文脈8倍、VRAM 95%の壁を抜けた](https://qiita.com/kenimo49/items/076e1faca78657b119ac) — 2026-12-21
+
 [Shai-Hulud が npm に入る7経路、Claude Skillsが最短](https://qiita.com/kenimo49/items/bccbebdf20334c22b27f) — 2026-12-14
 
 [あなたのメルマガ、迷惑メールを送る装置にされていませんか？ボット145件の実例](https://qiita.com/kenimo49/items/9b46a7ce53fa582f1dbb) — 2026-12-14
 
 [人がコードを読まないStrongDMのソフトウェアファクトリーを支える3つの部品](https://qiita.com/kenimo49/items/af06b8b874a2ed06abf9) — 2026-12-08
-
-[Claude Code cron運用の3罠、深夜に静かに死にます](https://qiita.com/kenimo49/items/daafee6cc00ba1544159) — 2026-12-07
 <!-- qiita ends -->
 
 More on [qiita.com/kenimo49](https://qiita.com/kenimo49)
 
 </td></tr></table>
 
-If my tools or research helped you, you can [sponsor my open-source work](https://github.com/sponsors/kenimo49).
+If this work has saved you time, you can support it through [GitHub Sponsors](https://github.com/sponsors/kenimo49) or [Ko-fi](https://ko-fi.com/kenimo49).
 
 ---
 
 <sub>This README rebuilds itself daily via <a href="https://github.com/kenimo49/kenimo49/blob/main/.github/workflows/update-readme.yml">GitHub Actions</a>, pulling from <a href="https://kenimoto.dev/ai/publications.md">kenimoto.dev/ai/publications.md</a> (the AI-readable feed), Zenn, and Qiita. <!-- updated starts -->
-Last refreshed: 2026-12-24 06:04 JST
+Last refreshed: 2026-12-25 00:25 JST
 <!-- updated ends --></sub>
