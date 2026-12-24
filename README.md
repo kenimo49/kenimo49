@@ -61,8 +61,8 @@ More: [rhythm-lens](https://github.com/kenimo49/rhythm-lens) (rhythm meter for J
 <td align="center" width="16%"><a href="https://kenimoto.dev/books/knowledge-graph-practical-guide/"><img height="190" src="assets/covers/knowledge-graph.jpg" alt="The Practical Knowledge Graph Guide" /><br /><sub><b>Knowledge&nbsp;Graph</b></sub></a></td>
 <td align="center" width="16%"><a href="https://kenimoto.dev/books/harness-engineering-guide/"><img height="190" src="assets/covers/harness-engineering-guide.jpg" alt="Harness Engineering" /><br /><sub><b>Harness&nbsp;Engineering</b></sub></a></td>
 <td align="center" width="16%"><a href="https://kenimoto.dev/books/claude-code-mastery/"><img height="190" src="assets/covers/claude-code-mastery.jpg" alt="Practical Claude Code" /><br /><sub><b>Claude&nbsp;Code</b></sub></a></td>
+<td align="center" width="16%"><a href="https://kenimoto.dev/books/local-llm-step-routing/"><img height="190" src="assets/covers/local-llm-step-routing.jpg" alt="Local LLM or Claude Code?" /><br /><sub><b>Local&nbsp;LLM&nbsp;or&nbsp;Claude&nbsp;Code?</b></sub></a></td>
 <td align="center" width="16%"><a href="https://kenimoto.dev/books/context-engineering/"><img height="190" src="assets/covers/context-engineering.jpg" alt="Context Engineering" /><br /><sub><b>Context&nbsp;Engineering</b></sub></a></td>
-<td align="center" width="16%"><a href="https://kenimoto.dev/books/harness-code-review/"><img height="190" src="assets/covers/harness-code-review.jpg" alt="Systematizing AI Code Review" /><br /><sub><b>AI&nbsp;Code&nbsp;Review</b></sub></a></td>
 </tr></table>
 
 Full catalog (EN / JA / PT / ES): [kenimoto.dev → Books](https://kenimoto.dev/books/)
