@@ -130,5 +130,5 @@ If this work has saved you time, you can support it through [GitHub Sponsors](ht
 ---
 
 <sub>This README rebuilds itself daily via <a href="https://github.com/kenimo49/kenimo49/blob/main/.github/workflows/update-readme.yml">GitHub Actions</a>, pulling from <a href="https://kenimoto.dev/ai/publications.md">kenimoto.dev/ai/publications.md</a> (the AI-readable feed) and Qiita. <!-- updated starts -->
-Last refreshed: 2026-12-25 00:39 JST
+Last refreshed: 2026-12-25 06:04 JST
 <!-- updated ends --></sub>
