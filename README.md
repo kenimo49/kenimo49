@@ -71,7 +71,7 @@ Full catalog (EN / JA / PT / ES): [kenimoto.dev → Books](https://kenimoto.dev/
 
 <table><tr><td valign="top" width="33%">
 
-### Blog (EN)
+### kenimoto.dev (EN)
 
 <!-- blog starts -->
 [Claude Agent SDK vs Claude Code: 3 Axes](https://kenimoto.dev/blog/claude-agent-sdk-vs-claude-code-3-axes/) — 2026-12-23
@@ -89,21 +89,21 @@ More on [kenimoto.dev](https://kenimoto.dev/blog/)
 
 </td><td valign="top" width="34%">
 
-### Zenn (JA)
+### kenimoto.dev (JA)
 
-<!-- zenn starts -->
-[RAGのリランカーのキャッシュが半分も効かなかった理由は400字の切り方だった](https://zenn.dev/kenimo49/articles/rag-reranker-cache-fixed-chunk) — 2026-12-04
+<!-- blog-ja starts -->
+[AGENTS.mdに戻すレビュー結果 3型](https://kenimoto.dev/ja/blog/agents-md-feedback-loop-3-types/) — 2026-12-24
 
-[AIレビューをAGENTS.mdに還流する3経路: 同じ指摘を消す設計](https://zenn.dev/kenimo49/articles/ai-review-agents-md-3-paths) — 2026-12-03
+[AI判定の精度は分野をまたぐとAUC 0.5](https://kenimoto.dev/ja/blog/ai-detector-cross-domain-auc/) — 2026-12-23
 
-[人間レビューを3ミッションに絞ると、Approveの意味は設計の承認に変わる](https://zenn.dev/kenimo49/articles/human-review-3-missions-approve-shift) — 2026-11-26
+[AIの「ではなく」 2025年のモデルだけ人の3倍](https://kenimoto.dev/ja/blog/ai-dewanaku-per-model/) — 2026-12-23
 
-[AI生成UIの動きを5パターンに分解したら、AIが絶対にやらない1つが見えた](https://zenn.dev/kenimo49/articles/ai-generated-ui-motion-5-patterns) — 2026-11-19
+[人の文章はAIに寄ったか 自分の68%を数え直す](https://kenimoto.dev/ja/blog/ai-vocabulary-coevolution-recount/) — 2026-12-23
 
-[技術的に正しい提案が通らない理由は、Cialdiniの4原理の順番にある](https://zenn.dev/kenimo49/articles/tech-proposal-cialdini-4-principles-order) — 2026-11-12
-<!-- zenn ends -->
+[CodeGraph は 22 本でなく 1 本](https://kenimoto.dev/ja/blog/codegraph-mcp-tool-22-janaku-1/) — 2026-12-23
+<!-- blog-ja ends -->
 
-More on [zenn.dev/kenimo49](https://zenn.dev/kenimo49)
+More on [kenimoto.dev/ja](https://kenimoto.dev/ja/blog/)
 
 </td><td valign="top" width="33%">
 
@@ -129,6 +129,6 @@ If this work has saved you time, you can support it through [GitHub Sponsors](ht
 
 ---
 
-<sub>This README rebuilds itself daily via <a href="https://github.com/kenimo49/kenimo49/blob/main/.github/workflows/update-readme.yml">GitHub Actions</a>, pulling from <a href="https://kenimoto.dev/ai/publications.md">kenimoto.dev/ai/publications.md</a> (the AI-readable feed), Zenn, and Qiita. <!-- updated starts -->
-Last refreshed: 2026-12-25 00:25 JST
+<sub>This README rebuilds itself daily via <a href="https://github.com/kenimo49/kenimo49/blob/main/.github/workflows/update-readme.yml">GitHub Actions</a>, pulling from <a href="https://kenimoto.dev/ai/publications.md">kenimoto.dev/ai/publications.md</a> (the AI-readable feed) and Qiita. <!-- updated starts -->
+Last refreshed: 2026-12-25 00:35 JST
 <!-- updated ends --></sub>
