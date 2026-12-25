@@ -92,6 +92,8 @@ More on [kenimoto.dev](https://kenimoto.dev/blog/)
 ### kenimoto.dev (JA)
 
 <!-- blog-ja starts -->
+[Opus 4.7 effort 5段階と料金の目安](https://kenimoto.dev/ja/blog/claude-opus-4-7-effort-5-dankai-ryoukin/) — 2026-12-25
+
 [AGENTS.mdに戻すレビュー結果 3型](https://kenimoto.dev/ja/blog/agents-md-feedback-loop-3-types/) — 2026-12-24
 
 [AI判定の精度は分野をまたぐとAUC 0.5](https://kenimoto.dev/ja/blog/ai-detector-cross-domain-auc/) — 2026-12-23
@@ -99,8 +101,6 @@ More on [kenimoto.dev](https://kenimoto.dev/blog/)
 [AIの「ではなく」 2025年のモデルだけ人の3倍](https://kenimoto.dev/ja/blog/ai-dewanaku-per-model/) — 2026-12-23
 
 [人の文章はAIに寄ったか 自分の68%を数え直す](https://kenimoto.dev/ja/blog/ai-vocabulary-coevolution-recount/) — 2026-12-23
-
-[CodeGraph は 22 本でなく 1 本](https://kenimoto.dev/ja/blog/codegraph-mcp-tool-22-janaku-1/) — 2026-12-23
 <!-- blog-ja ends -->
 
 More on [kenimoto.dev/ja](https://kenimoto.dev/ja/blog/)
@@ -130,5 +130,5 @@ If this work has saved you time, you can support it through [GitHub Sponsors](ht
 ---
 
 <sub>This README rebuilds itself daily via <a href="https://github.com/kenimo49/kenimo49/blob/main/.github/workflows/update-readme.yml">GitHub Actions</a>, pulling from <a href="https://kenimoto.dev/ai/publications.md">kenimoto.dev/ai/publications.md</a> (the AI-readable feed) and Qiita. <!-- updated starts -->
-Last refreshed: 2026-12-25 06:04 JST
+Last refreshed: 2026-12-26 06:04 JST
 <!-- updated ends --></sub>
