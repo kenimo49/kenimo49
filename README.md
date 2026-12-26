@@ -74,6 +74,8 @@ Full catalog (EN / JA / PT / ES): [kenimoto.dev → Books](https://kenimoto.dev/
 ### kenimoto.dev (EN)
 
 <!-- blog starts -->
+[AGENTS.md vs CLAUDE.md: 3 Review Bounce Patterns](https://kenimoto.dev/blog/agents-md-vs-claude-md-3-bounce-patterns/) — 2026-12-26
+
 [Claude Agent SDK vs Claude Code: 3 Axes](https://kenimoto.dev/blog/claude-agent-sdk-vs-claude-code-3-axes/) — 2026-12-23
 
 [CodeGraph Ships 1 MCP Tool by Default, Not 22](https://kenimoto.dev/blog/codegraph-1-mcp-tool-by-default-not-22/) — 2026-12-22
@@ -81,8 +83,6 @@ Full catalog (EN / JA / PT / ES): [kenimoto.dev → Books](https://kenimoto.dev/
 [Claude Code /fast Mode on Opus 4.7: 2x Billing](https://kenimoto.dev/blog/claude-fast-mode-opus-4-7-2x-billing/) — 2026-12-18
 
 [Sakana AI: The One Loop Behind 3 Techniques](https://kenimoto.dev/blog/sakana-ai-how-it-works/) — 2026-12-17
-
-[Flash Attention 3 KV Cache: nanochat in 352 LOC](https://kenimoto.dev/blog/nanochat-inference-engine-flash-attention-3-kv-cache/) — 2026-12-16
 <!-- blog ends -->
 
 More on [kenimoto.dev](https://kenimoto.dev/blog/)
@@ -92,6 +92,8 @@ More on [kenimoto.dev](https://kenimoto.dev/blog/)
 ### kenimoto.dev (JA)
 
 <!-- blog-ja starts -->
+[ローカルLLMの振り分けを3層の決定木に分けた](https://kenimoto.dev/ja/blog/local-llm-step-routing-3-layer-decision-tree/) — 2026-12-26
+
 [Opus 4.7 effort 5段階と料金の目安](https://kenimoto.dev/ja/blog/claude-opus-4-7-effort-5-dankai-ryoukin/) — 2026-12-25
 
 [AGENTS.mdに戻すレビュー結果 3型](https://kenimoto.dev/ja/blog/agents-md-feedback-loop-3-types/) — 2026-12-24
@@ -99,8 +101,6 @@ More on [kenimoto.dev](https://kenimoto.dev/blog/)
 [AI判定の精度は分野をまたぐとAUC 0.5](https://kenimoto.dev/ja/blog/ai-detector-cross-domain-auc/) — 2026-12-23
 
 [AIの「ではなく」 2025年のモデルだけ人の3倍](https://kenimoto.dev/ja/blog/ai-dewanaku-per-model/) — 2026-12-23
-
-[人の文章はAIに寄ったか 自分の68%を数え直す](https://kenimoto.dev/ja/blog/ai-vocabulary-coevolution-recount/) — 2026-12-23
 <!-- blog-ja ends -->
 
 More on [kenimoto.dev/ja](https://kenimoto.dev/ja/blog/)
@@ -130,5 +130,5 @@ If this work has saved you time, you can support it through [GitHub Sponsors](ht
 ---
 
 <sub>This README rebuilds itself daily via <a href="https://github.com/kenimo49/kenimo49/blob/main/.github/workflows/update-readme.yml">GitHub Actions</a>, pulling from <a href="https://kenimoto.dev/ai/publications.md">kenimoto.dev/ai/publications.md</a> (the AI-readable feed) and Qiita. <!-- updated starts -->
-Last refreshed: 2026-12-26 06:04 JST
+Last refreshed: 2026-12-27 06:04 JST
 <!-- updated ends --></sub>
