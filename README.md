@@ -92,6 +92,8 @@ More on [kenimoto.dev](https://kenimoto.dev/blog/)
 ### kenimoto.dev (JA)
 
 <!-- blog-ja starts -->
+[Claude Code MCP一覧に出ない3原因](https://kenimoto.dev/ja/blog/mcp-json-not-in-mcp-list-3-causes/) — 2026-12-29
+
 [CLAUDE.md5%をhookで塞ぐexit2](https://kenimoto.dev/ja/blog/claude-md-5-percent-hook-exit-2/) — 2026-12-27
 
 [ローカルLLMの振り分けを3層の決定木に分けた](https://kenimoto.dev/ja/blog/local-llm-step-routing-3-layer-decision-tree/) — 2026-12-26
@@ -99,8 +101,6 @@ More on [kenimoto.dev](https://kenimoto.dev/blog/)
 [Opus 4.7 effort 5段階と料金の目安](https://kenimoto.dev/ja/blog/claude-opus-4-7-effort-5-dankai-ryoukin/) — 2026-12-25
 
 [AGENTS.mdに戻すレビュー結果 3型](https://kenimoto.dev/ja/blog/agents-md-feedback-loop-3-types/) — 2026-12-24
-
-[AI判定の精度は分野をまたぐとAUC 0.5](https://kenimoto.dev/ja/blog/ai-detector-cross-domain-auc/) — 2026-12-23
 <!-- blog-ja ends -->
 
 More on [kenimoto.dev/ja](https://kenimoto.dev/ja/blog/)
@@ -130,5 +130,5 @@ If this work has saved you time, you can support it through [GitHub Sponsors](ht
 ---
 
 <sub>This README rebuilds itself daily via <a href="https://github.com/kenimo49/kenimo49/blob/main/.github/workflows/update-readme.yml">GitHub Actions</a>, pulling from <a href="https://kenimoto.dev/ai/publications.md">kenimoto.dev/ai/publications.md</a> (the AI-readable feed) and Qiita. <!-- updated starts -->
-Last refreshed: 2026-12-29 06:04 JST
+Last refreshed: 2026-12-30 06:04 JST
 <!-- updated ends --></sub>
