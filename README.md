@@ -110,6 +110,8 @@ More on [kenimoto.dev/ja](https://kenimoto.dev/ja/blog/)
 ### Qiita (JA)
 
 <!-- qiita starts -->
+[ローカルLLMに丸投げすると96件がフロンティア行き、3層決定木で半分に減らした](https://qiita.com/kenimo49/items/6932486fc189b97e0185) — 2026-12-28
+
 [LLM as a judgeは10通り壊して試す、本番で嘘を言わせないために](https://qiita.com/kenimo49/items/d4f394128ee7f6967e12) — 2026-12-21
 
 [KV量子化2フラグでQwenの文脈8倍、VRAM 95%の壁を抜けた](https://qiita.com/kenimo49/items/076e1faca78657b119ac) — 2026-12-21
@@ -117,8 +119,6 @@ More on [kenimoto.dev/ja](https://kenimoto.dev/ja/blog/)
 [Shai-Hulud が npm に入る7経路、Claude Skillsが最短](https://qiita.com/kenimo49/items/bccbebdf20334c22b27f) — 2026-12-14
 
 [あなたのメルマガ、迷惑メールを送る装置にされていませんか？ボット145件の実例](https://qiita.com/kenimo49/items/9b46a7ce53fa582f1dbb) — 2026-12-14
-
-[人がコードを読まないStrongDMのソフトウェアファクトリーを支える3つの部品](https://qiita.com/kenimo49/items/af06b8b874a2ed06abf9) — 2026-12-08
 <!-- qiita ends -->
 
 More on [qiita.com/kenimo49](https://qiita.com/kenimo49)
@@ -130,5 +130,5 @@ If this work has saved you time, you can support it through [GitHub Sponsors](ht
 ---
 
 <sub>This README rebuilds itself daily via <a href="https://github.com/kenimo49/kenimo49/blob/main/.github/workflows/update-readme.yml">GitHub Actions</a>, pulling from <a href="https://kenimoto.dev/ai/publications.md">kenimoto.dev/ai/publications.md</a> (the AI-readable feed) and Qiita. <!-- updated starts -->
-Last refreshed: 2026-12-31 06:04 JST
+Last refreshed: 2027-01-01 06:04 JST
 <!-- updated ends --></sub>
